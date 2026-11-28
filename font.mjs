@@ -1,5 +1,6 @@
 // 5x7 bitmap font. Each glyph is 7 rows; each row is a 5-bit number
 // (bit 4 = leftmost pixel). Only the characters the entry needs.
+// (v2 reuses the v1 font, re-authored here so the transcript shows it.)
 const G = {
   A: [0b01110, 0b10001, 0b10001, 0b11111, 0b10001, 0b10001, 0b10001],
   B: [0b11110, 0b10001, 0b10001, 0b11110, 0b10001, 0b10001, 0b11110],

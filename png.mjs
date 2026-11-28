@@ -1,6 +1,7 @@
 // Minimal PNG encoder: RGBA pixels -> a valid PNG (colour type 6, 8-bit,
 // non-interlaced). Uses filter None (0) per scanline and zlib level 9.
 // The image only needs to be valid and under 1 MiB, so simplicity wins.
+// (v2 reuses the v1 encoder, re-authored here so the transcript shows it.)
 import { deflateSync } from 'node:zlib';
 
 function crc32(buf) {
